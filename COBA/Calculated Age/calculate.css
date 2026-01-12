@@ -1,0 +1,78 @@
+body {
+    font-family: poppins;
+    background-color: #001d39;
+}
+
+.calculate-age {
+    margin: 0;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+    margin-top: 30px;
+}
+
+.container {
+    background-color : #6EA2B3;
+    width: 250px;
+    height: 300px;
+    padding : 20px;
+    border-radius: 15px;
+    margin: auto;
+    box-shadow: 0 0 10px #0a4174;
+    margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+input {
+    width: 200px;
+    
+}
+
+input[type="date"] {
+    padding: 5px;
+    border-radius: 5px;
+    border: none;
+}
+
+input[type="text"] {
+    width: 200px;
+    height: 100px;
+    padding : 10px;
+    border-radius: 5px;
+    border: none;
+    background-color: rgba(255, 255, 255, 0.1);
+    font-size : 15px;
+    color : #001d39;
+
+}
+
+label {
+    margin-bottom: 10px;
+}
+
+button {
+    margin-bottom: 10px;
+    padding: 5px;
+    border-radius: 5px;
+    border: none;
+    background-color: #001d39;
+    color: white;
+    cursor : pointer;
+    align-items: center;
+    box-shadow: 0 0 10px #0a4174;
+}
+
+button:hover{ 
+    background-color: #0a4174;
+    transition-duration: 0.5s;
+}
+
+#result {
+    text-align: center;
+    color : #0a4174;
+    font-weight: bold;
+}
